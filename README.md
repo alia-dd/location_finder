@@ -16,15 +16,15 @@ A Flutter application that integrates **Google Maps**, **Google Directions API**
 ## 📱 Screenshots
 
 
-<img src="images/image1.jpeg" width="100" />
-<img src="images/image2.jpeg" width="100" />
-<img src="images/image3.jpeg" width="100" />
-<img src="images/image4.jpeg" width="100" />
-<img src="images/image5.jpeg" width="100" />
-<img src="images/image6.jpeg" width="100" />
-<img src="images/image7.jpeg" width="100" />
-<img src="images/image8.jpeg" width="100" />
-<img src="images/image9.jpeg" width="100" />
+<img src="images/Image1.jpeg" width="100" />
+<img src="images/Image2.jpeg" width="100" />
+<img src="images/Image3.jpeg" width="100" />
+<img src="images/Image4.jpeg" width="100" />
+<img src="images/Image5.jpeg" width="100" />
+<img src="images/Image6.jpeg" width="100" />
+<img src="images/Image7.jpeg" width="100" />
+<img src="images/Image8.jpeg" width="100" />
+<img src="images/Image9.jpeg" width="100" />
 
 
 ## 🛠️ Setup & Installation
@@ -169,17 +169,3 @@ flutter run
     * `internet_connection_checker_plus`
     * `google_fonts`
 
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-```
-
----
-
-⚡ I can also add a **Postman API Testing Guide section** with an example JSON response, if you want to show developers how to verify that their Directions API works before connecting it to Flutter.  
-
-👉 Do you want me to add that as well?
-```
