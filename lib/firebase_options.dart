@@ -53,7 +53,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCiQ-KBQaMce6ZIcHbboGnp5aXWh19DlqA',
+    apiKey: '',
     appId: '1:552843508699:android:95d50afe808250553e45fe',
     messagingSenderId: '552843508699',
     projectId: 'final-project-firebase-51707',
