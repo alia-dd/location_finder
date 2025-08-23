@@ -16,8 +16,7 @@ A Flutter application that integrates **Google Maps**, **Google Directions API**
 ## 📱 Screenshots
 
 
-<img src="images/Image1.jpeg" width="100" />
-<img src="images/Image2.jpeg" width="100" />
+<img src="images/Image1.jpeg" width="100" /> <img src="images/Image2.jpeg" width="100" />
 <img src="images/Image3.jpeg" width="100" />
 <img src="images/Image4.jpeg" width="100" />
 <img src="images/Image5.jpeg" width="100" />
