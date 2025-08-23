@@ -1,19 +1,3 @@
-Perfect 👍 I’ll make you a **complete README.md in markdown** that you can copy-paste into your project. It will include:
-
-* 📌 Project intro
-* 🚀 Features
-* 🛠️ Setup & installation
-* 🔑 Google Maps & Directions API setup instructions
-* 🔥 Firebase setup
-* ▶️ How to run
-* ❗ Troubleshooting
-* 📜 License
-
-Here’s the **ready-to-use README.md**:
-
----
-
-````markdown
 # 📍 Location Finder (Flutter + Google Maps + Firebase)
 
 A Flutter application that integrates **Google Maps**, **Google Directions API**, and **Firebase** to provide **real-time location tracking, route drawing with polylines, and connectivity monitoring**.
